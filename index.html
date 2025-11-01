@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="az">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>İstifadəçilər siyahısı</title>
+
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>İstifadəçilər</h1>
+
+      <form id="addUserForm" class="user-form">
+        <input type="text" placeholder="Ad" name="nameInp" />
+        <input
+          type="number"
+          placeholder="Yaş"
+          min="18"
+          max="65"
+          name="ageInp"
+        />
+        <input type="text" placeholder="İş yeri" name="workInp" />
+        <input type="submit" value="Əlavə et" />
+      </form>
+
+      <input
+        type="search"
+        placeholder="Axtar..."
+        id="searchInp"
+        class="search-input"
+      />
+
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Ad</th>
+            <th>Yaş</th>
+            <th>İş yeri</th>
+            <th>Hərəkətlər</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/toastify-js"
+    ></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
